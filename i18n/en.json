@@ -1,0 +1,19 @@
+{
+  "cpu": "cpu",
+  "mem": "mem",
+  "net": "net",
+  "total": "CPU",
+  "load": "Load avg",
+  "ram": "RAM",
+  "swap": "Swap",
+  "disk": "Disk",
+  "down": "Down",
+  "up": "Up",
+  "totalDown": "Total",
+  "uptime": "up %1",
+  "battery": "BAT %1%",
+  "pCores": "P-cores",
+  "eCores": "E-cores",
+  "lpCores": "LP E-cores",
+  "allCores": "Cores"
+}

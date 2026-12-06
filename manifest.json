@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "omarchy-ascii-monitor",
+  "name": "ASCII Monitor",
+  "version": "0.1.0",
+  "author": "roberbravo",
+  "description": "A btop-style system monitor drawn on the desktop: CPU by core type, memory, disk and network, in the current theme colors",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Monitor.qml"
+  }
+}
